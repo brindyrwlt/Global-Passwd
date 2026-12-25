@@ -314,6 +314,8 @@ Start the server, and everything should work just fine!
 | 26.3 | 1.1 |
 | 26.2 | 1.0 |
 
+> This table shows tested Minecraft versions for each plugin version. It doesn't always mean these are the only usable Minecraft versions. Please proceed at your own risk.
+
 # Report a bug
 
 Feel free to [open an Issue](https://github.com/brindyrwlt/Global-Passwd/issues) on the GitHub page of this plugin if you encounter any bugs or things you would like to change, add, etc., in this plugin.
